@@ -1,28 +1,30 @@
-# Malak Elgwaely: portfolio website
+# Malak Elgwaely — Portfolio
 
-A lightweight, dependency-free static site. Open `index.html` in a browser, or host the folder on any static host.
+My personal portfolio website: projects, skills, certificates and CV in one place.
 
-## Files
-- `index.html`: all page content and structure
-- `style.css`: design system (colours, type, layout, responsive and reduced-motion rules)
-- `script.js`: progressive enhancement only (mobile menu, active section, scroll reveal, certificate dialog). The page is fully readable without it.
-- `Malak_Elgwaely_CV.pdf`: CV, linked from the hero and the download button
-- `assets/screenshots/`: screenshots of this site (used as the portfolio project preview)
-- `assets/certificates/`: certificate images (optional, see below)
+**Live site:** https://malakelgwaely-portfolio.vercel.app/
 
-## Adding certificate images
-Place these files in `assets/certificates/` with exactly these names:
-- `cyber_cisco.png` (Cisco, Introduction to Cybersecurity)
-- `screenshot.png` (ITI, Python Programming Basics)
-- `BASEF.png` (BASEF participation)
+![Portfolio homepage](assets/screenshots/desktop-hero.png)
 
-If a file is missing, the card shows the issuer initials instead, so nothing appears broken.
+## Built with
 
-## Changing content
-All text is in `index.html`. Certificate titles and details used in the dialog are in the `certs` object in `script.js`.
+Plain HTML, CSS and JavaScript. No framework and no build step — the page is fully readable with JavaScript disabled, and `script.js` only adds progressive enhancement (mobile menu, active section highlighting, scroll reveal and the certificate dialog).
 
-## Regenerating screenshots
-Screenshots were captured with Playwright and Chromium at 1440 px (desktop) and 390 px at 2x (mobile).
+## Highlights
 
+- Responsive layout for phone and desktop, with reduced-motion support
+- Project case studies with screenshots
+- Certificates section with a detail dialog
+- Downloadable CV linked from the hero section
 
-Recent update: added Malak’s supplied Alexandria portrait to the hero, extended the subtle orbital/grid background language throughout the page, and hardened certificate dialog interactions to prevent unwanted page scrolling.
+## Run it locally
+
+Open `index.html` in a browser, or serve the folder with any static host.
+
+## Structure
+
+- `index.html` — page content and structure
+- `style.css` — design system: colours, type, layout and responsive rules
+- `script.js` — progressive enhancement only
+- `assets/` — screenshots and certificate images
+- `Malak_Elgwaely_CV.pdf` — CV linked from the site
