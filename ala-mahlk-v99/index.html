@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>على مهلك — مخطط سنتك 2027</title>
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="على مهلك" />
+<meta property="og:title" content="على مهلك — مخطط سنتك 2027" />
+<meta property="og:description" content="سنتك كلها في أجندة واحدة: تخطيط وقرآن وجوانب حياتك، على مهلك خطوة خطوة." />
+<meta property="og:url" content="https://3la-mahlk.vercel.app/" />
+<meta property="og:image" content="https://3la-mahlk.vercel.app/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="على مهلك — مخطط سنتك 2027" />
+<meta name="twitter:image" content="https://3la-mahlk.vercel.app/og.png" />
+<meta name="description" content="مخطط سنة عربي: كوارترات وتقويم شهري ورمضان وعادات ورودمابس وكتب وفلوس وخيط صور — بيتنظم على حسب اختياراتك وبياناتك على جهازك." />
+<link rel="icon" href="/icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<meta name="theme-color" content="#35614c" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="على مهلك" />
+</head>
+<body>
+<div id="root"><p style="font-family:system-ui;text-align:center;padding:3rem 1rem;color:#35614c;font-weight:700">بجهّز «على مهلك»…</p></div>
+<script>
+(async () => {
+  const BUILD = "myd0j01k";
+  const load = async (name, parts) => {
+    const chunks = await Promise.all(Array.from({length: parts}, (_, i) => fetch(`/${name}-${i + 1}.b64?v=${BUILD}`).then((r) => r.text())));
+    const bin = atob(chunks.join(""));
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+    return await new Response(stream).text();
+  };
+  const [css, js] = await Promise.all([load("style", 1), load("app", 25)]);
+  const style = document.createElement("style");
+  style.textContent = css;
+  document.head.appendChild(style);
+  const url = URL.createObjectURL(new Blob([js], { type: "text/javascript" }));
+  await import(url);
+})();
+</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
