@@ -27,7 +27,7 @@
 <div id="root"><p style="font-family:system-ui;text-align:center;padding:3rem 1rem;color:#35614c;font-weight:700">بجهّز «على مهلك»…</p></div>
 <script>
 (async () => {
-  const BUILD = "myd0j01k";
+  const BUILD = "myd161nm";
   const load = async (name, parts) => {
     const chunks = await Promise.all(Array.from({length: parts}, (_, i) => fetch(`/${name}-${i + 1}.b64?v=${BUILD}`).then((r) => r.text())));
     const bin = atob(chunks.join(""));
